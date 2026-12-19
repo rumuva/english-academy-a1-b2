@@ -9,8 +9,8 @@ const styles = `
 .rm-visual .rm-board h3{font-size:clamp(20px,3vw,26px);line-height:1.2}
 .rm-visual .rm-lead{font-size:.92rem;color:var(--sub);margin:7px 0 20px;line-height:1.5}
 .rm-visual .rm-map{display:grid;grid-template-columns:1fr .87fr 1fr;grid-template-rows:1fr 1fr;gap:12px 26px;align-items:stretch;position:relative;isolation:isolate}
-.rm-visual .rm-map:before,.rm-visual .rm-map:after{content:'';position:absolute;z-index:-1;left:25%;right:25%;height:2px;background:var(--line);top:25%;box-shadow:0 0 0 1px var(--line);transform:rotate(22deg)}
-.rm-visual .rm-map:after{top:75%;transform:rotate(-22deg)}
+.rm-visual .rm-map:before,.rm-visual .rm-map:after{content:'';position:absolute;z-index:-1;left:25%;right:25%;top:24%;bottom:24%;background:linear-gradient(to bottom right,transparent calc(50% - 1.5px),var(--line) calc(50% - 1.5px),var(--line) calc(50% + 1.5px),transparent calc(50% + 1.5px));pointer-events:none}
+.rm-visual .rm-map:after{background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--line) calc(50% - 1.5px),var(--line) calc(50% + 1.5px),transparent calc(50% + 1.5px))}
 .rm-visual .rm-node{background:var(--node);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:11px;padding:15px;min-width:0;position:relative;box-shadow:0 3px 8px #18304708}
 .rm-visual .rm-node:nth-of-type(3n){border-left-color:var(--accent)}
 .rm-visual .rm-node strong{display:block;color:var(--teal);font-size:1rem;margin-bottom:5px;line-height:1.25}
